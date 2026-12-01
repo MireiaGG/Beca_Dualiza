@@ -34,14 +34,13 @@
             <div class="galeria-hero-contenido">
                 <h2>Resultados del proyecto</h2>
                 <p>
-                    Después del trabajo de laboratorio y del procesamiento bioinformático,
-                    llegamos a la fase de revisión e interpretación de los datos. En este
-                    apartado se presentan los resultados obtenidos y las conclusiones que
-                    podemos extraer del estudio de las muestras de coral.
+                    En este apartado se presentan algunos de los resultados obtenidos y
+                    algunas conclusiones que se han podido extraer durante todo el proceso
+                    del estudio de las muestras de coral.
                 </p>
             </div>
             <div class="dualiza-hero-decoracion">
-                <img src="img/resultados.png" alt="Gráfico ascendente que representa los resultados de la investigación">
+                <img src="img/proyectoResBBDUK.png" alt="Resultados ejemplares de BBDUK">
             </div>
         </section>
 
@@ -50,15 +49,23 @@
                 <div class="dualiza-titulo">
                     <h2>Del procesamiento al análisis</h2>
                     <p>
-                        A lo largo del proyecto se prepararon y procesaron datos de secuenciación
-                        para poder estudiar las muestras. Las etapas de control de calidad,
-                        filtrado y análisis bioinformático permitieron organizar la información
-                        y dejarla preparada para su interpretación.
+                        En este apartado se encontrarán algunos de los resultados obtenidos
+                        de forma paprcial, ya que estos nos han permitido avanzar en la
+                        identificación de los microorganismos de las muestras de coral.
                     </p>
                     <p>
-                        <strong>En esta sección:</strong> se pueden incorporar los resultados
-                        concretos de los análisis, acompañados de tablas, gráficos o imágenes
-                        generadas durante la investigación.
+                        A lo largo del proyecto se prepararon y procesaron datos de secuenciación
+                        para poder estudiar las muestras. Las etapas de control de calidad, filtrado
+                        y análisis bioinformático permitieron organizar la información y dejarla
+                        preparada para su interpretación.
+                    </p>
+                    <p>
+                        <strong>En esta sección:</strong> Se han implementado y automatizado los flujos de trabajo
+                        iniciales. Se optó por BBDUK como herramienta de filtrado por ofrecer mayor
+                        rigurosidad que FASTP. El procesamiento de ARN (con SortMeRNA y la base de
+                        datos SILVA) permitió reducir el "ruido" derivado del ARN ribosómico. Las
+                        muestras limpias se transfirieron mediante SCP al servidor SuperDualiza para
+                        la fase de ensamblaje.
                     </p>
                 </div>
             </div>
@@ -68,10 +75,9 @@
             <div class="dualiza-seccion-cabecera">
                 <div class="dualiza-titulo">
                     <h2>Resultados principales</h2>
-                    <!-- Sustituir los textos entre corchetes por los datos finales del proyecto. -->
-                    <p><strong>Resultados del análisis:</strong> [Añadir aquí los principales resultados obtenidos en el análisis bioinformático.]</p>
-                    <p><strong>Comparación de muestras:</strong> [Indicar qué diferencias o similitudes se observaron entre las muestras estudiadas, si las hubo.]</p>
-                    <p><strong>Datos destacados:</strong> [Incluir cifras, microorganismos identificados, gráficos o tablas que puedan compartirse.]</p>
+                    <p><strong>Control de Calidad Inicial:</strong> Se evaluó con éxito la calidad de las lecturas crudas en formato FASTQ utilizando la herramienta <strong>FASTQC</strong>, garantizando que los datos iniciales cumplían los estándares mínimos.</p>
+                    <p><strong>Filtrado y Limpieza de ADN:</strong> Se compararon las herramientas de filtrado FASTP y BBDUK. Se optó por <strong>BBDUK</strong> al ofrecer un filtrado más estricto y de mayor calidad. Este proceso se automatizó mediante scripts en Bash (enfoque paired-end).</p>
+                    <p><strong>Procesamiento de ARN:</strong> Se detectó un alto nivel de "ruido" debido al exceso de ARN ribosómico (ARNr). Se implementó <strong>SortMeRNA</strong> junto a la base de datos <strong>SILVA</strong> para su eliminación, dividiendo las muestras para gestionar el elevado consumo de memoria RAM del servidor.</p>
                 </div>
             </div>
         </section>
@@ -87,7 +93,19 @@
                         el trabajo sirvió para adquirir experiencia en herramientas de biología
                         molecular, gestión de datos y resolución de problemas técnicos.
                     </p>
-                    <p>[Completar con las conclusiones específicas que se puedan justificar a partir de los resultados.]</p>
+                    <p>
+                        Se ha validado un flujo de trabajo automatizado para el tratamiento de
+                        datos NGS, optimizando recursos computacionales mediante la selección de
+                        herramientas como <strong>BBDUK</strong> y <strong>SortMeRNA</strong>.
+                        La investigación ha evidenciado los retos de la secuenciación en entornos
+                        con limitaciones de recursos.
+                    </p>
+                    <p>
+                        Los próximos pasos incluyen la finalización del ensamblaje de las muestras
+                        y la identificación de los microorganismos presentes en los corales. Se
+                        prevé la publicación de los resultados finales y la presentación de las
+                        conclusiones en foros científicos.
+                    </p>
                 </div>
             </div>
         </section>
