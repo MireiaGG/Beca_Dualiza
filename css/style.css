@@ -2266,154 +2266,144 @@ footer {
 .apartado-resultados {
     background: linear-gradient(145deg, #315b75, #4b91a2);
 }
+/* =========================================================
+   13. RESULTADOS DEL PROYECTO
+   Estilos añadidos sin modificar el resto de páginas
+   ========================================================= */
+.navbar-marca { display:flex; flex-direction:column; gap:3px; flex-shrink:0; }
+.navbar-marca h1 { margin:0; }
+.navbar-marca span { color:#64748b; font-size:11px; font-weight:600; letter-spacing:.5px; }
+.resultados-etiqueta { display:inline-block; margin-bottom:12px; color:#4386a4; font-size:12px; font-weight:800; letter-spacing:2px; }
+.resultados-seccion { width:90%; max-width:1200px; margin:45px auto; padding:30px; background:#fff; border:1px solid #dbe7ee; border-radius:14px; box-shadow:0 5px 20px rgba(30,58,138,.055); }
+.resultados-seccion-cabecera { max-width:800px; margin-bottom:28px; }
+.resultados-seccion-cabecera h2 { margin:0 0 12px; color:#1e3a8a; font-size:27px; }
+.resultados-seccion-cabecera p { color:#536575; font-size:16px; line-height:1.8; }
+.resultados-flujo { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.resultados-paso { min-height:175px; padding:22px; background:#f1f6f9; border:1px solid #e0ebf1; border-radius:13px; }
+.resultados-paso-numero { display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; margin-bottom:15px; color:#286b8b; background:#d9eaf3; border-radius:11px; font-size:13px; font-weight:800; }
+.resultados-paso small { display:block; margin-bottom:6px; color:#4386a4; font-size:11px; font-weight:800; letter-spacing:1.2px; }
+.resultados-paso h3 { margin:0 0 8px; color:#173c59; font-size:17px; }
+.resultados-paso p { margin:0; color:#607789; font-size:14px; line-height:1.65; }
+.resultados-herramientas { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+.resultados-herramienta { padding:22px 18px; background:#f2f7fa; border:1px solid #e0ebf1; border-radius:13px; transition:transform .25s ease,box-shadow .25s ease; }
+.resultados-herramienta:hover { transform:translateY(-4px); box-shadow:0 8px 20px rgba(20,60,90,.09); }
+.resultados-herramienta-destacada { background:#e8f2f7; border-color:#c5dfe9; }
+.resultados-herramienta-marca { display:grid; place-items:center; width:43px; height:43px; margin-bottom:15px; color:#286b8b; background:#d9eaf3; border-radius:12px; font-size:17px; font-weight:800; }
+.resultados-herramienta h3 { margin:0 0 9px; color:#173c59; font-size:17px; }
+.resultados-herramienta p { min-height:82px; margin:0 0 14px; color:#607789; font-size:13px; line-height:1.65; }
+.resultados-herramienta span { display:inline-block; padding:6px 9px; color:#347b9b; background:#deedf4; border-radius:20px; font-size:10px; font-weight:700; }
+.resultados-conclusiones { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; }
+.resultados-conclusion { padding:23px; background:#f2f7fa; border-bottom:4px solid #8bbbd0; border-radius:12px; }
+.resultados-conclusion strong { display:block; margin-bottom:12px; color:#4386a4; font-size:25px; }
+.resultados-conclusion h3 { margin:0 0 8px; color:#173c59; font-size:17px; }
+.resultados-conclusion p { margin:0; color:#607789; font-size:14px; line-height:1.7; }
+.resultados-futuro { background:#edf5f9; }
+.resultados-timeline { margin-left:12px; padding-left:28px; border-left:2px solid #b7d5e4; }
+.resultados-timeline-item { position:relative; padding:0 0 25px 12px; }
+.resultados-timeline-item:last-child { padding-bottom:0; }
+.resultados-timeline-item::before { content:""; position:absolute; top:3px; left:-38px; width:15px; height:15px; background:#4d94b3; border:4px solid #edf5f9; border-radius:50%; }
+.resultados-timeline-item h3 { margin:0 0 6px; color:#173c59; font-size:17px; }
+.resultados-timeline-item p { margin:0; color:#607789; line-height:1.7; }
+@media (max-width:900px) { .resultados-hero { padding:38px 5%; gap:22px; } .resultados-flujo { grid-template-columns:repeat(2,1fr); } .resultados-herramientas { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:700px) { .navbar-marca span { font-size:9px; } .resultados-hero { flex-direction:column; text-align:center; } .resultados-hero-imagen { flex:auto; width:min(100%,340px); min-width:0; height:210px; } .resultados-seccion { width:92%; margin:30px auto; padding:22px 17px; } .resultados-seccion-cabecera h2 { font-size:23px; } .resultados-flujo,.resultados-herramientas,.resultados-conclusiones { grid-template-columns:1fr; } .resultados-herramienta p { min-height:0; } }
+
+
 
 /* =========================================================
-   AJUSTES DE CABECERA Y BLOQUE DEL MUSEO — INICIO 2026
+   MUSEO DE HISTORIA NATURAL DE VIENA — INDEX
+   Selectores adaptados a las clases reales de index.html
    ========================================================= */
-
-/* Marca de la cabecera: título principal y subtítulo */
-.navbar-marca {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    flex-shrink: 0;
-    gap: 3px;
-}
-
-.navbar-marca h1 {
-    margin: 0;
-    line-height: 1.05;
-}
-
-.navbar-marca > span {
-    color: #64748b;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: .25px;
-    white-space: nowrap;
-}
-
-/* Presentación del Museo de Historia Natural de Viena */
-.museo-colaborador {
-    display: flex;
+.colaboradores.museo-colaborador {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 390px);
+    grid-template-areas: "texto imagen";
     align-items: center;
-    justify-content: space-between;
-    gap: clamp(24px, 5vw, 65px);
+    gap: 34px;
     padding: 30px 38px;
+    background: #ffffff;
 }
 
-.museo-texto {
-    flex: 1 1 58%;
+.colaboradores.museo-colaborador .museo-texto {
+    grid-area: texto;
     min-width: 0;
 }
 
-.museo-etiqueta {
+.colaboradores.museo-colaborador .museo-etiqueta {
     display: inline-block;
-    margin-bottom: 9px;
-    color: #2563a6;
-    font-size: 10px;
+    margin: 0 0 10px;
+    color: #4386a4;
+    font-size: 11px;
     font-weight: 800;
-    letter-spacing: 1.8px;
+    letter-spacing: 1.7px;
 }
 
-.museo-texto h2 {
-    margin: 0 0 6px;
+.colaboradores.museo-colaborador .museo-texto h2 {
+    margin: 0 0 7px;
     color: #1e3a8a;
-    font-size: clamp(20px, 2.2vw, 27px);
-    line-height: 1.2;
+    font-size: clamp(21px, 2.2vw, 28px);
+    line-height: 1.25;
 }
 
-.museo-ubicacion {
-    margin: 0 0 13px;
+.colaboradores.museo-colaborador .museo-ubicacion {
+    margin: 0 0 14px;
     color: #64748b;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
 }
 
-.museo-descripcion {
+.colaboradores.museo-colaborador .museo-descripcion {
     max-width: 650px;
-    margin: 0 0 14px;
+    margin: 0 0 17px;
     color: #526579;
-    font-size: 13px;
-    line-height: 1.65;
+    font-size: 14px;
+    line-height: 1.75;
 }
 
-.museo-datos {
+.colaboradores.museo-colaborador .museo-datos {
     display: flex;
     flex-wrap: wrap;
-    gap: 7px 18px;
+    gap: 9px 18px;
 }
 
-.museo-datos span {
+.colaboradores.museo-colaborador .museo-datos span {
     color: #64748b;
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.5;
 }
 
-.museo-datos strong {
+.colaboradores.museo-colaborador .museo-datos strong {
     color: #1e3a8a;
-    font-size: 12px;
+    font-size: 13px;
 }
 
-.museo-imagen {
+.colaboradores.museo-colaborador .museo-imagen {
+    grid-area: imagen;
     display: block;
-    flex: 0 1 34%;
-    width: 34%;
-    max-width: 350px;
-    height: 190px;
+    width: 100%;
+    max-width: 390px;
+    height: 225px;
+    margin: 0;
     object-fit: cover;
     object-position: center;
     border-radius: 12px;
     box-shadow: 0 6px 18px rgba(30, 58, 138, .12);
 }
 
-@media (max-width: 900px) {
-    .navbar-marca h1 {
-        font-size: 21px;
+@media (max-width: 700px) {
+    .colaboradores.museo-colaborador {
+        grid-template-columns: 1fr;
+        grid-template-areas: "imagen" "texto";
+        gap: 20px;
+        padding: 23px 20px;
     }
 
-    .navbar-marca > span {
-        font-size: 9px;
-    }
-
-    .museo-colaborador {
-        gap: 24px;
-        padding: 26px;
-    }
-
-    .museo-imagen {
-        flex-basis: 36%;
-        width: 36%;
-        height: 175px;
-    }
-}
-
-@media (max-width: 650px) {
-    .navbar-marca h1 {
-        font-size: 17px;
-    }
-
-    .navbar-marca > span {
-        font-size: 8px;
-        white-space: normal;
-    }
-
-    .museo-colaborador {
-        flex-direction: column-reverse;
-        align-items: stretch;
-        gap: 18px;
-        padding: 22px 18px;
-    }
-
-    .museo-imagen {
-        flex: none;
+    .colaboradores.museo-colaborador .museo-imagen {
         width: 100%;
         max-width: none;
-        height: 190px;
+        height: 210px;
     }
 
-    .museo-texto h2 {
-        font-size: 21px;
+    .colaboradores.museo-colaborador .museo-texto h2 {
+        font-size: 22px;
     }
 }
-
