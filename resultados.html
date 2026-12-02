@@ -1,121 +1,231 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Resultados y conclusiones del Proyecto Dualiza sobre microorganismos asociados a corales.">
-    <title>Resultados | Proyecto Dualiza</title>
+    <meta name="description" content="Resultados del proyecto Dualiza sobre el procesamiento bioinformático de muestras de coral y el estudio de sus microorganismos.">
+    <title>Resultados del proyecto | Proyecto Dualiza</title>
     <link rel="icon" href="img/adn.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-         <div class="navbar-marca">
-                <h1>Proyecto Dualiza</h1>
-                <span>Estudio de microorganismos 2026</span>
-            </div>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="dualiza.html">¿Qué es Dualiza?</a></li>
-                <li class="menu-item">
-                    <a href="proyecto.html" class="activo">Proyecto ▼</a>
-                    <ul class="submenu">
-                        <li><a href="retos.html">Retos</a></li>
-                        <li><a href="viaje.html">Viaje</a></li>
-                        <li><a href="resultados.html" class="activo">Resultados</a></li>
-                    </ul>
-                </li>
-                <li><a href="galeria.html">Galería</a></li>
-                <li><a href="quienes-somos.html">Quiénes somos</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
-        <section class="galeria-hero">
-            <div class="galeria-hero-contenido">
-                <h2>Resultados del proyecto</h2>
-                <p>
-                    En este apartado se presentan algunos de los resultados obtenidos y
-                    algunas conclusiones que se han podido extraer durante todo el proceso
-                    del estudio de las muestras de coral.
-                </p>
-            </div>
-            <div class="dualiza-hero-decoracion">
-                <img src="img/resultados.png" alt="Resultados ejemplares de BBDUK">
-            </div>
-        </section>
+<header>
+    <nav class="navbar">
+        <div class="navbar-marca">
+            <h1>Proyecto Dualiza</h1>
+            <span>Estudio de microorganismos 2026</span>
+        </div>
 
-        <section class="dualiza-seccion">
-            <div class="dualiza-seccion-cabecera">
-                <div class="dualiza-titulo">
-                    <h2>Del procesamiento al análisis</h2>
-                    <p>
-                        En este apartado se encontrarán algunos de los resultados obtenidos
-                        de forma paprcial, ya que estos nos han permitido avanzar en la
-                        identificación de los microorganismos de las muestras de coral.
-                    </p>
-                    <p>
-                        A lo largo del proyecto se prepararon y procesaron datos de secuenciación
-                        para poder estudiar las muestras. Las etapas de control de calidad, filtrado
-                        y análisis bioinformático permitieron organizar la información y dejarla
-                        preparada para su interpretación.
-                    </p>
-                    <p>
-                        <strong>En esta sección:</strong> Se han implementado y automatizado los flujos de trabajo
-                        iniciales. Se optó por BBDUK como herramienta de filtrado por ofrecer mayor
-                        rigurosidad que FASTP. El procesamiento de ARN (con SortMeRNA y la base de
-                        datos SILVA) permitió reducir el "ruido" derivado del ARN ribosómico. Las
-                        muestras limpias se transfirieron mediante SCP al servidor SuperDualiza para
-                        la fase de ensamblaje.
-                    </p>
-                </div>
-            </div>
-        </section>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="dualiza.html">¿Qué es Dualiza?</a></li>
+            <li class="menu-item">
+                <a href="proyecto.html">Proyecto ▼</a>
+                <ul class="submenu">
+                    <li><a href="retos.html">Retos</a></li>
+                    <li><a href="viaje.html">Viaje</a></li>
+                    <li><a href="resultados.html" class="activo">Resultados</a></li>
+                </ul>
+            </li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+        </ul>
+    </nav>
+</header>
 
-        <section class="dualiza-seccion">
-            <div class="dualiza-seccion-cabecera">
-                <div class="dualiza-titulo">
-                    <h2>Resultados principales</h2>
-                    <p><strong>Control de Calidad Inicial:</strong> Se evaluó con éxito la calidad de las lecturas crudas en formato FASTQ utilizando la herramienta <strong>FASTQC</strong>, garantizando que los datos iniciales cumplían los estándares mínimos.</p>
-                    <p><strong>Filtrado y Limpieza de ADN:</strong> Se compararon las herramientas de filtrado FASTP y BBDUK. Se optó por <strong>BBDUK</strong> al ofrecer un filtrado más estricto y de mayor calidad. Este proceso se automatizó mediante scripts en Bash (enfoque paired-end).</p>
-                    <p><strong>Procesamiento de ARN:</strong> Se detectó un alto nivel de "ruido" debido al exceso de ARN ribosómico (ARNr). Se implementó <strong>SortMeRNA</strong> junto a la base de datos <strong>SILVA</strong> para su eliminación, dividiendo las muestras para gestionar el elevado consumo de memoria RAM del servidor.</p>
-                </div>
-            </div>
-        </section>
+<main>
 
-        <section class="dualiza-seccion">
-            <div class="dualiza-seccion-cabecera">
-                <div class="dualiza-titulo">
-                    <h2>Conclusiones y próximos pasos</h2>
-                    <p>
-                        El proyecto permitió recorrer distintas fases de una investigación
-                        bioinformática: desde la preparación de las muestras y el tratamiento
-                        de los datos hasta su análisis. Además de los resultados científicos,
-                        el trabajo sirvió para adquirir experiencia en herramientas de biología
-                        molecular, gestión de datos y resolución de problemas técnicos.
-                    </p>
-                    <p>
-                        Se ha validado un flujo de trabajo automatizado para el tratamiento de
-                        datos NGS, optimizando recursos computacionales mediante la selección de
-                        herramientas como <strong>BBDUK</strong> y <strong>SortMeRNA</strong>.
-                        La investigación ha evidenciado los retos de la secuenciación en entornos
-                        con limitaciones de recursos.
-                    </p>
-                    <p>
-                        Los próximos pasos incluyen la finalización del ensamblaje de las muestras
-                        y la identificación de los microorganismos presentes en los corales. Se
-                        prevé la publicación de los resultados finales y la presentación de las
-                        conclusiones en foros científicos.
-                    </p>
-                </div>
-            </div>
-        </section>
-    </main>
+    <!-- CABECERA CON EL MISMO DISEÑO QUE RETOS Y VIAJE -->
+    <section class="galeria-hero resultados-hero">
+        <div class="galeria-hero-contenido">
+            <span class="galeria-etiqueta">INVESTIGACIÓN · PROYECTO DUALIZA</span>
+            <h2>Resultados del proyecto</h2>
+            <p>
+                En este apartado se presentan algunos de los resultados obtenidos
+                y las conclusiones extraídas durante el estudio de las muestras
+                de coral y el procesamiento de sus datos.
+            </p>
+        </div>
 
-    <footer>
-        <p>Proyecto Dualiza · Investigación de microorganismos asociados a corales</p>
-    </footer>
+        <div class="galeria-hero-decoracion">
+            <img src="img/resultados.png"
+                 alt="Ilustración de los resultados del proyecto de investigación">
+        </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="resultados-seccion">
+        <div class="resultados-seccion-cabecera">
+            <span class="resultados-etiqueta">EL PROCESO</span>
+            <h2>Del procesamiento al análisis</h2>
+            <p>
+                Para poder estudiar las muestras fue necesario preparar los datos
+                mediante distintas herramientas bioinformáticas. Este proceso
+                permitió realizar controles de calidad, filtrar las lecturas y
+                organizar los archivos para las siguientes fases del estudio.
+            </p>
+        </div>
+
+        <div class="resultados-flujo">
+            <article class="resultados-paso">
+                <span class="resultados-paso-numero">01</span>
+                <small>DATOS INICIALES</small>
+                <h3>Archivos FASTQ</h3>
+                <p>Partimos de los archivos que contienen las lecturas obtenidas mediante secuenciación.</p>
+            </article>
+
+            <article class="resultados-paso">
+                <span class="resultados-paso-numero">02</span>
+                <small>CONTROL DE CALIDAD</small>
+                <h3>FASTQC</h3>
+                <p>Revisamos la calidad inicial de las secuencias para detectar posibles problemas.</p>
+            </article>
+
+            <article class="resultados-paso">
+                <span class="resultados-paso-numero">03</span>
+                <small>FILTRADO</small>
+                <h3>BBDUK</h3>
+                <p>Aplicamos el filtrado de las lecturas y comparamos esta herramienta con FASTP.</p>
+            </article>
+
+            <article class="resultados-paso">
+                <span class="resultados-paso-numero">04</span>
+                <small>PROCESAMIENTO</small>
+                <h3>SortMeRNA y SILVA</h3>
+                <p>Utilizamos SortMeRNA junto con la base de datos SILVA para reducir la presencia de ARN ribosómico.</p>
+            </article>
+
+            <article class="resultados-paso">
+                <span class="resultados-paso-numero">05</span>
+                <small>TRANSFERENCIA</small>
+                <h3>Servidor SuperDualiza</h3>
+                <p>Transferimos las muestras procesadas mediante SCP para continuar el trabajo en el servidor.</p>
+            </article>
+
+            <article class="resultados-paso">
+                <span class="resultados-paso-numero">06</span>
+                <small>FASE SIGUIENTE</small>
+                <h3>Ensamblaje y análisis</h3>
+                <p>El objetivo es completar el ensamblaje e identificar los microorganismos asociados a las muestras de coral.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- HERRAMIENTAS Y RESULTADOS -->
+    <section class="resultados-seccion">
+        <div class="resultados-seccion-cabecera">
+            <span class="resultados-etiqueta">HERRAMIENTAS UTILIZADAS</span>
+            <h2>Resultados principales</h2>
+            <p>
+                Durante el proyecto evaluamos distintas herramientas y organizamos
+                el procesamiento para obtener datos preparados para continuar
+                con el análisis.
+            </p>
+        </div>
+
+        <div class="resultados-herramientas">
+            <article class="resultados-herramienta">
+                <div class="resultados-herramienta-marca">F</div>
+                <h3>FASTQC</h3>
+                <p>Se utilizó para comprobar la calidad de los archivos FASTQ originales.</p>
+                <span>Control de calidad</span>
+            </article>
+
+            <article class="resultados-herramienta resultados-herramienta-destacada">
+                <div class="resultados-herramienta-marca">B</div>
+                <h3>BBDUK</h3>
+                <p>Se comparó con FASTP y se seleccionó para realizar el filtrado de las lecturas.</p>
+                <span>Filtrado seleccionado</span>
+            </article>
+
+            <article class="resultados-herramienta">
+                <div class="resultados-herramienta-marca">S</div>
+                <h3>SortMeRNA</h3>
+                <p>Se empleó para separar secuencias de ARN ribosómico de las muestras.</p>
+                <span>Filtrado de ARN</span>
+            </article>
+
+            <article class="resultados-herramienta">
+                <div class="resultados-herramienta-marca">S</div>
+                <h3>SILVA</h3>
+                <p>Se utilizó como base de datos de referencia junto con SortMeRNA.</p>
+                <span>Base de datos</span>
+            </article>
+        </div>
+
+        <p class="resultados-nota">
+            Para agilizar el trabajo, automatizamos el filtrado mediante scripts
+            de Bash y organizamos el procesamiento de las muestras teniendo en
+            cuenta la memoria disponible en el servidor.
+        </p>
+    </section>
+
+    <!-- CONCLUSIONES -->
+    <section class="resultados-seccion">
+        <div class="resultados-seccion-cabecera">
+            <span class="resultados-etiqueta">BALANCE DEL PROYECTO</span>
+            <h2>Conclusiones</h2>
+            <p>
+                El trabajo realizado nos ha permitido avanzar en la preparación
+                de las muestras y establecer una metodología de procesamiento
+                para continuar con la investigación.
+            </p>
+        </div>
+
+        <div class="resultados-conclusiones">
+            <article class="resultados-conclusion">
+                <strong>01</strong>
+                <h3>Automatización</h3>
+                <p>Implementamos scripts de Bash para automatizar parte del filtrado y facilitar el procesamiento de las muestras.</p>
+            </article>
+
+            <article class="resultados-conclusion">
+                <strong>02</strong>
+                <h3>Selección de herramientas</h3>
+                <p>Evaluamos distintas herramientas y seleccionamos BBDUK para el filtrado realizado en el proyecto.</p>
+            </article>
+
+            <article class="resultados-conclusion">
+                <strong>03</strong>
+                <h3>Organización del trabajo</h3>
+                <p>Adaptamos el procesamiento a los recursos disponibles y preparamos los datos para las siguientes etapas.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- PRÓXIMOS PASOS -->
+    <section class="resultados-seccion resultados-futuro">
+        <div class="resultados-seccion-cabecera">
+            <span class="resultados-etiqueta">LO QUE VIENE</span>
+            <h2>Próximos pasos</h2>
+            <p>El proyecto continúa con nuevas fases que permitirán profundizar en el estudio de las muestras.</p>
+        </div>
+
+        <div class="resultados-timeline">
+            <div class="resultados-timeline-item">
+                <h3>Finalizar el ensamblaje</h3>
+                <p>Completar el ensamblaje de las muestras procesadas.</p>
+            </div>
+
+            <div class="resultados-timeline-item">
+                <h3>Identificar microorganismos</h3>
+                <p>Continuar el análisis para identificar los microorganismos asociados a los corales.</p>
+            </div>
+
+            <div class="resultados-timeline-item">
+                <h3>Compartir los resultados</h3>
+                <p>Recoger los resultados del estudio y preparar su presentación en espacios científicos.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Proyecto Dualiza</p>
+</footer>
+
 </body>
 </html>
